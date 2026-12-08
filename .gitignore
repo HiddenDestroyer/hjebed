@@ -1,0 +1,18 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.DS_Store
+*.local.json
+.env
+__pycache__/
+
+# Private evaluation assets belong in edgelab101/elab-skills-internal.
+/eval/
+/evaluations/
+/goldset/
+/goldsets/
+/transcripts/
+/case-metadata/
+/run_manifest.json
+/results.json
+/audit.md
+**/goldset*.md
+**/rubric*.md
